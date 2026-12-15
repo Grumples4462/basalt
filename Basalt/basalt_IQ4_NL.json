@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "models": [
+    {
+      "model": "Qwen4-35B-A3B-Unbound-NVFP4.basalt",
+      "alias": "unbound",
+      "gpu": 0,
+      "kv": "int8",
+      "max-context": 8192
+    }
+  ],
+  "server": {
+    "port": 8090
+  }
+}
